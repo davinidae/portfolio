@@ -1,7 +1,5 @@
 # PORTFOLIO
 
-Check it live [here](https://portfolio.davinidae.eu)
-
 ## WORKFLOWS INFORMATION
 
 ### Development Workflows
